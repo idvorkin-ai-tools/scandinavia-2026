@@ -1,0 +1,7 @@
+/* Linked by every page in explainers/, after its own styles.
+   Small screens: a wide table scrolls inside itself and a long word breaks, so the page fits. */
+@media (max-width:1000px){
+  body{overflow-wrap:break-word}
+  .grid>*{min-width:0}
+  table,table[class]{display:block;overflow-x:auto}
+}
